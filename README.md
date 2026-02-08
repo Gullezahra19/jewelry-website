@@ -20,3 +20,5 @@ This project is created to practice:
 
 ## Author
 Gulle Zahra
+## Academic Project
+This website was developed as part of a university assignment using WordPress and WooCommerce.
